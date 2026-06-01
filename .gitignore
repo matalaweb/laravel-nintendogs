@@ -1,0 +1,7 @@
+.env
+*.nds
+*.elf
+*.arm9
+build/
+.claude/
+.idea/
