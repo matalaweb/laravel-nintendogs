@@ -1,0 +1,32 @@
+{
+  "name": "laravel/nintendogs",
+  "description": "The PHP framework for web artisans. Say its name three times.",
+  "type": "shopping",
+  "require": {
+    "nintendo/ds": "lite",
+    "nintendogs": "lab-and-friends",
+    "devkitpro/libnds": "*",
+    "laravel/kennel": "^1.0",
+    "laravel/touch-screen": "^1.0",
+    "laravel/sanctum": "^4.0",
+    "stylus": "1",
+    "microphone": "1"
+  },
+  "require-dev": {
+    "tennis-ball": "*",
+    "flying-disc": "$75",
+    "bubbles": "$30"
+  },
+  "conflict": {
+    "wifi": "*",
+    "fingers": "*",
+    "dogs/4-at-home": "*",
+    "cats": "*"
+  },
+  "scripts": {
+    "post-shopping-require": "place 3rd or better in the Disc Competition",
+    "post-shopping-remove": "the game makes you watch"
+  },
+  "trainer-money": 42,
+  "minimum-stability": "fed"
+}

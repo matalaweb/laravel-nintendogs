@@ -1,0 +1,7 @@
+#!/usr/bin/env bash
+# shopping: the Laravel Nintendogs package manager. Packages are items. Items cost trainer money.
+case "${1:-}" in
+  require) printf '\n  %-24s $75\n  %-24s $42\n\n  Place 3rd or better in the Disc Competition and try again.\n' "Flying Disc ............" "Trainer money .........."; exit 1 ;;
+  remove)  echo; echo "  You can give an item away. The game makes you watch."; exit 1 ;;
+  *)       echo; echo "  Usage: shopping require <package>"; exit 1 ;;
+esac
