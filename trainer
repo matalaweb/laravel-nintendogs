@@ -1,0 +1,21 @@
+#!/usr/bin/env bash
+# trainer: the Laravel Nintendogs console. Every command is a trick, taught by voice.
+#   ./trainer sit                 serve. The application sits. Do not move.
+#   ./trainer make:model Shiba    adopt a model. $500.
+#   ./trainer walk                migrate. You draw the route.
+#   ./trainer bark-mode           queue:work. Close the lid.
+#   ./trainer pet                 tinker.
+#   ./trainer bath                optimize:clear.
+cmd=${1:-}; arg=${2:-}
+teach() { printf '\n  Say it.           "%s"\n  Say it again.     "%s"\n  Say it again.     "%s"\n\n  Trick learned: %s\n' "$1" "$1" "$1" "$(echo "$1" | tr a-z A-Z)"; }
+case "$cmd" in
+  sit)        teach sit; echo "  The application is sitting. It is now serving. Do not move." ;;
+  make:model) teach make:model; echo "  Model app/Models/${arg:-Puppy}.c has been adopted. \$500. There is no refund." ;;
+  walk)       teach walk; echo "  Drawing route... done."; echo "  Your model found: a tennis ball (schema: +1 column)."
+              echo "  Your model found: trash. (schema: -1 column, you did not get to choose which.)" ;;
+  bark-mode)  teach "bark mode"; echo "  Close the lid. Jobs will run when you pass someone on the bus." ;;
+  pet)        teach pet; echo "  Rubbing the screen... the model is happy. Nothing was evaluated." ;;
+  bath)       teach bath; echo "  The model is clean. It did not want to be." ;;
+  "lie down") teach "lie down"; echo "  Maintenance mode. It will get up when it wants to." ;;
+  *)          echo; echo "  (head tilt)"; echo; echo "  It heard you. It has decided not to. There is no --help."; exit 1 ;;
+esac
