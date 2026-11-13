@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Laravel Nintendogs - Say Its Name Three Times</title>
+<style>
+  :root { --shell:#DCE9F5; --edge:#9FB6CC; --ink:#1F2430; --sky:#CDEBFF; --red:#FF2D20; --grass:#8FD37A; }
+  html, body { margin:0; background:#B9CFE3; }
+  body { display:grid; place-items:center; min-height:100vh; padding:24px 0; box-sizing:border-box; color:var(--ink); font: 13px/1.5 "Helvetica Neue", Arial, sans-serif; }
+  .ds { width:600px; }
+  .half { background:var(--shell); border:3px solid var(--edge); border-radius:22px; padding:20px; box-sizing:border-box; box-shadow:0 20px 50px rgba(0,0,0,.25); }
+  .half.top { border-bottom-left-radius:8px; border-bottom-right-radius:8px; }
+  .half.bottom { border-top-left-radius:8px; border-top-right-radius:8px; margin-top:6px; }
+  .hinge { height:14px; margin:0 40px; background:var(--edge); border-radius:0 0 6px 6px; }
+  .screen { background:#1F2430; padding:6px; border-radius:4px; }
+  .screen img { width:100%; display:block; }
+  .touch { background:var(--sky); width:100%; box-sizing:border-box; padding:14px 18px; min-height:384px; }
+  .touch h2 { font-size:11px; letter-spacing:2px; text-transform:uppercase; margin:12px 0 4px; color:var(--red); }
+  .icons { display:grid; grid-template-columns:repeat(4,1fr); gap:8px; }
+  .icon { background:#fff; border:2px solid var(--edge); border-radius:10px; padding:8px; text-align:center; font-weight:bold; font-size:12px; cursor:pointer; }
+  .icon small { display:block; font-weight:normal; font-size:10px; color:#4A5568; margin-top:2px; }
+  ul { margin:4px 0; padding-left:16px; } li { margin:2px 0; }
+  b { color:var(--red); }
+  .chart { width:100%; display:block; border-radius:6px; margin-top:4px; }
+  .bubble { background:#fff; border:2px solid var(--edge); border-radius:14px; padding:6px 12px; display:inline-block; margin-top:8px; font-weight:bold; }
+  .cols { display:grid; grid-template-columns:1fr 1fr; gap:0 18px; }
+  .side { display:flex; justify-content:space-between; align-items:center; margin-top:10px; font-size:10px; color:#4A5568; }
+  .dpad { width:46px; height:46px; background:var(--edge); border-radius:6px; clip-path: polygon(33% 0,66% 0,66% 33%,100% 33%,100% 66%,66% 66%,66% 100%,33% 100%,33% 66%,0 66%,0 33%,33% 33%); }
+  .abxy { display:grid; grid-template-columns:1fr 1fr; gap:4px; } .abxy span { width:18px; height:18px; border-radius:50%; background:var(--edge); display:block; }
+  a { color:var(--ink); }
+  footer { font-size:10px; color:#4A5568; margin-top:10px; border-top:1px solid var(--edge); padding-top:6px; }
+</style>
+</head>
+<body>
+<main class="ds">
+  <div class="half top">
+    <div class="screen"><img src="hero.svg" alt="Top screen: a pixel-art Lab puppy next to the words Laravel Nintendogs"></div>
+    <div class="side"><span>TOP SCREEN. READ-ONLY. LOOKING IS ALLOWED.</span><span>Nintendo DS Lite</span></div>
+  </div>
+  <div class="hinge"></div>
+  <div class="half bottom">
+    <div class="screen"><div class="touch">
+      <div class="icons">
+        <div class="icon">FEED<small>daily</small></div>
+        <div class="icon">WATER<small>daily</small></div>
+        <div class="icon">WALK<small>migrate</small></div>
+        <div class="icon">PET<small>tinker</small></div>
+      </div>
+      <div class="bubble">"Say its name." &nbsp;🎤</div>
+      <h2>Everything you love, renamed</h2>
+      <ul>
+        <li><b>Trainer</b> replaces Artisan. Every command is a trick, taught by voice, three times.</li>
+        <li><b>Kennel ORM</b>: models are puppies. Three at home, five at the hotel. Neglected models run away.</li>
+        <li><b>Touch Screen</b> replaces Blade. Two screens. The top one is read-only.</li>
+        <li><b>Shopping</b> replaces Composer. Packages cost trainer money. Place 3rd or better.</li>
+        <li><b>Walks</b> replace migrations. You draw the route. You cannot un-walk a dog.</li>
+        <li><b>Bark Mode</b> replaces queues. Jobs run while the lid is closed.</li>
+        <li><b>Sanctum</b>, unchanged. If it comes when called, you are authenticated.</li>
+      </ul>
+      <div class="cols">
+        <section>
+          <h2>Networking</h2>
+          <p>No Wi-Fi. There was never Wi-Fi. Bark Mode: two closed DS units within 30 metres. Requests arrive when you pass someone on the bus. The payload is a tennis ball.</p>
+          <h2>Install</h2>
+          <p>Step 1: Go to the Kennel. Choose a puppy.<br>Step 2: Name it. Say it again. Say it again.<br>Step 3: That is the framework. Pet it.</p>
+        </section>
+        <section>
+          <h2>Benchmarks</h2>
+          <img class="chart" src="benchmark.svg" alt="Laravel Nintendogs comes when called 60 percent of the time; nothing else heard you">
+        </section>
+      </div>
+      <h2 id="learn">Learn: From Puppy to Production</h2>
+      <ul>
+        <li>Choosing a Breed (the only decision that matters)</li>
+        <li>Say Its Name Three Times (2 min)</li>
+        <li>Bark Mode: Networking With the Lid Closed (1 bus ride)</li>
+        <li>It Ran Away (∞)</li>
+      </ul>
+      <p><a href="../README.md">Read the manual</a> · It is on the top screen. You may not touch it.</p>
+      <footer>A parody. Not affiliated with Laravel LLC, Nintendo, or any actual dog.</footer>
+    </div></div>
+    <div class="side"><div class="dpad"></div><span>TOUCH HERE</span><div class="abxy"><span></span><span></span><span></span><span></span></div></div>
+  </div>
+</main>
+</body>
+</html>
